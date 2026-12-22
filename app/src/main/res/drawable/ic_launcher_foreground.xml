@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    NetPilot mark: a navigation arrow ("pilot") drawn as a small network graph ("net").
+    Geometry stays inside the 66dp adaptive-icon safe zone centred on (54,54).
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Arrow body -->
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M54,32 L70,74 L54,63 L38,74 Z" />
+    <!-- Network edges -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M54,32 L70,74 L54,63 L38,74 Z M54,32 L54,63" />
+    <!-- Nodes -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M38,74m-4.5,0a4.5,4.5 0,1 1,9 0a4.5,4.5 0,1 1,-9 0 M70,74m-4.5,0a4.5,4.5 0,1 1,9 0a4.5,4.5 0,1 1,-9 0 M54,63m-3.5,0a3.5,3.5 0,1 1,7 0a3.5,3.5 0,1 1,-7 0" />
+    <!-- Leading node (the pilot) -->
+    <path
+        android:fillColor="#FF7FE3FF"
+        android:pathData="M54,32m-5.5,0a5.5,5.5 0,1 1,11 0a5.5,5.5 0,1 1,-11 0" />
+</vector>

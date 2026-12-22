@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NetPilot</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Inicio</string>
+    <string name="nav_devices">Dispositivos</string>
+    <!-- Short label for the bottom bar: five items leave ~80dp each on a phone. -->
+    <string name="nav_devices_short">Equipos</string>
+    <string name="nav_access_control">Acceso</string>
+    <string name="nav_network_monitor">Monitor</string>
+    <string name="nav_router">Router</string>
+    <string name="nav_activity_log">Actividad</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="nav_protected_devices">Dispositivos protegidos</string>
+    <string name="nav_recovery">Recuperar acceso</string>
+    <string name="nav_back">Volver</string>
+
+    <!-- Connect router -->
+    <string name="connect_title">Conecta tu router</string>
+    <string name="connect_subtitle">Ingresa los datos de administración de tu router para gestionar tu red.</string>
+    <string name="connect_host">Dirección del router</string>
+    <string name="connect_host_hint">Normalmente 192.168.1.1 o 192.168.100.1</string>
+    <string name="connect_host_error">Dirección IP inválida</string>
+    <string name="connect_user">Usuario</string>
+    <string name="connect_pass">Contraseña</string>
+    <string name="connect_toggle_pass">Mostrar u ocultar contraseña</string>
+    <string name="connect_action">Conectar</string>
+    <string name="connect_demo">Probar con router de demostración</string>
+    <string name="connect_security_note">Tu contraseña se guarda cifrada en este dispositivo con Android Keystore. No se envía a ningún servidor.</string>
+    <string name="connect_current_router">Conectado a %1$s</string>
+    <string name="connect_forget">Desconectar y olvidar router</string>
+    <string name="connect_forget_title">¿Olvidar este router?</string>
+    <string name="connect_forget_body">Se borrará la contraseña guardada y tendrás que volver a ingresarla.</string>
+
+    <string name="section_not_available_title">Sección en desarrollo</string>
+    <string name="section_not_available_body">Esta sección se habilitará cuando su funcionalidad esté implementada y verificada con un router real.</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_router_card">Tu router</string>
+    <string name="dashboard_firmware">Firmware %1$s</string>
+    <string name="dashboard_stat_online">En línea</string>
+    <string name="dashboard_stat_total">Dispositivos</string>
+    <string name="dashboard_stat_blocked">Bloqueados</string>
+    <string name="dashboard_see_devices">Ver dispositivos</string>
+    <string name="dashboard_see_access">Administrar acceso</string>
+    <string name="dashboard_unknown_router">Router desconocido</string>
+
+    <!-- Access -->
+    <string name="access_empty_title">Sin bloqueos activos</string>
+    <string name="access_empty_body">Los dispositivos que bloquees aparecerán aquí. Puedes bloquear desde la pestaña Dispositivos.</string>
+    <string name="access_unblock">Desbloquear</string>
+    <string name="access_drift_warning">%1$d regla(s) que aplicaste ya no están en el router. Pudo borrarlas una actualización del proveedor.</string>
+    <string name="access_blocked_count">%1$d dispositivo(s) bloqueado(s)</string>
+    <string name="access_result_unblocked">%1$s desbloqueado</string>
+    <string name="access_offline">Desconectado</string>
+
+    <!-- Monitor -->
+    <string name="monitor_section_devices">Dispositivos</string>
+    <string name="monitor_section_connection">Tipo de conexión</string>
+    <string name="monitor_section_bands">Banda Wi-Fi</string>
+    <string name="monitor_section_signal">Calidad de señal</string>
+    <string name="monitor_stat_online">En línea</string>
+    <string name="monitor_stat_offline">Desconectados</string>
+    <string name="monitor_stat_total">Total</string>
+    <string name="monitor_stat_blocked">Bloqueados</string>
+    <string name="monitor_wired">Cable</string>
+    <string name="monitor_wireless">Wi-Fi</string>
+    <string name="monitor_private_mac">Con MAC privada</string>
+    <string name="monitor_band_24">2.4 GHz</string>
+    <string name="monitor_band_5">5 GHz</string>
+    <string name="monitor_band_6">6 GHz</string>
+    <string name="monitor_signal_strong">Buena</string>
+    <string name="monitor_signal_medium">Media</string>
+    <string name="monitor_signal_weak">Débil</string>
+    <string name="monitor_signal_unknown">Sin dato</string>
+    <string name="monitor_empty">El router no reporta dispositivos para analizar.</string>
+    <string name="monitor_no_traffic_note">Tu router no expone estadísticas de tráfico por dispositivo, así que el monitor se basa en conexión, banda y señal.</string>
+
+    <!-- Router info -->
+    <string name="router_model">Modelo</string>
+    <string name="router_brand">Marca</string>
+    <string name="router_firmware">Firmware</string>
+    <string name="router_firmware_unknown">No disponible</string>
+    <string name="router_features_title">Qué puede hacer NetPilot con tu router</string>
+    <string name="router_feature_list_devices">Ver dispositivos conectados</string>
+    <string name="router_feature_block_wifi">Bloquear Wi-Fi de un dispositivo</string>
+    <string name="router_feature_block_internet">Bloquear solo Internet (manteniendo red local)</string>
+    <string name="router_feature_bandwidth">Priorizar o limitar ancho de banda (QoS)</string>
+    <string name="router_feature_read_info">Leer información del router</string>
+    <string name="router_feature_read_rules">Leer reglas de acceso</string>
+    <string name="router_feature_supported">Disponible</string>
+    <string name="router_feature_unsupported">No disponible en este router</string>
+    <string name="router_bandwidth_note">Tu Huawei HG8245W5-6T no incluye control de ancho de banda (QoS) en su panel; por eso esa función no aparece. Otros routers (TP-Link, ASUS, MikroTik) sí lo permiten.</string>
+    <string name="router_open_compatibility">Ver routers compatibles</string>
+    <string name="router_simulated">Router de demostración (datos simulados)</string>
+
+    <!-- Compatibility -->
+    <string name="nav_compatibility">Routers compatibles</string>
+    <string name="compat_intro">NetPilot funciona con el panel de administración de cada router. Esto es lo que soporta hoy; solo se marca como probado lo verificado en un equipo real.</string>
+    <string name="compat_level_tested">Probado</string>
+    <string name="compat_level_experimental">Experimental</string>
+    <string name="compat_level_planned">Planeado</string>
+    <string name="compat_feature_list">Ver dispositivos</string>
+    <string name="compat_feature_wifi">Bloquear Wi-Fi</string>
+    <string name="compat_feature_internet">Bloquear Internet</string>
+    <string name="compat_feature_bandwidth">Ancho de banda (QoS)</string>
+    <string name="compat_feature_parental">Control parental</string>
+    <string name="compat_request">¿Tu router no está? Dinos el modelo y lo evaluamos.</string>
+
+    <!-- Vendors -->
+    <string name="vendor_huawei">Huawei</string>
+    <string name="vendor_tplink">TP-Link</string>
+    <string name="vendor_zte">ZTE</string>
+    <string name="vendor_mikrotik">MikroTik</string>
+    <string name="vendor_asus">ASUS</string>
+    <string name="vendor_other">Otro</string>
+
+    <!-- Common -->
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_confirm">Confirmar</string>
+    <string name="action_understood">Entendido</string>
+    <string name="action_retry">Reintentar</string>
+    <string name="action_undo">Deshacer</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_add">Agregar</string>
+    <string name="action_refresh">Actualizar</string>
+
+    <!-- Device types -->
+    <string name="device_type_phone">Celular</string>
+    <string name="device_type_tablet">Tablet</string>
+    <string name="device_type_computer">Computadora</string>
+    <string name="device_type_tv">Televisor</string>
+    <string name="device_type_streaming">Reproductor multimedia</string>
+    <string name="device_type_game_console">Consola</string>
+    <string name="device_type_smart_speaker">Bocina inteligente</string>
+    <string name="device_type_camera">Cámara</string>
+    <string name="device_type_printer">Impresora</string>
+    <string name="device_type_wearable">Reloj o wearable</string>
+    <string name="device_type_network">Equipo de red</string>
+    <string name="device_type_smart_home">Dispositivo inteligente</string>
+    <string name="device_type_unknown">Dispositivo desconocido</string>
+    <string name="device_type_probable">%1$s (probable)</string>
+
+    <!-- Devices -->
+    <string name="devices_simulated_banner">Router de demostración: todos los datos de esta pantalla son simulados.</string>
+    <string name="devices_no_router_title">No hay un router conectado</string>
+    <string name="devices_no_router_body">El soporte para tu router (Huawei HG8245W5-6T) se habilitará cuando se valide contra el equipo real.</string>
+    <string name="devices_error_title">No se pudo cargar la lista</string>
+    <string name="devices_empty">El router no reporta dispositivos.</string>
+    <string name="devices_count">%1$d en línea · %2$d en total</string>
+    <string name="device_chip_this_phone">Este teléfono</string>
+    <string name="device_chip_protected">Protegido</string>
+    <string name="device_chip_no_internet">Sin Internet</string>
+    <string name="device_chip_wifi_denied">Wi-Fi bloqueado</string>
+    <string name="device_chip_offline">Desconectado</string>
+    <string name="device_chip_private_mac">MAC privada</string>
+
+    <string name="device_detail_brand">Marca</string>
+    <string name="device_detail_model">Modelo</string>
+    <string name="device_detail_vendor">Fabricante de red (IEEE)</string>
+    <string name="device_detail_type">Tipo</string>
+    <string name="device_detail_hostname">Nombre de red</string>
+    <string name="device_detail_ip">Dirección IP</string>
+    <string name="device_detail_mac">Dirección MAC</string>
+    <string name="device_detail_connection">Conexión</string>
+    <string name="device_detail_unknown">Desconocido</string>
+    <string name="device_detail_model_unknown">No disponible (el dispositivo no lo anuncia)</string>
+    <string name="device_detail_private_mac_note">MAC privada: el dispositivo la genera al azar, por eso no revela su fabricante.</string>
+    <string name="device_nickname_label">Nombre personalizado</string>
+    <string name="device_nickname_hint">Ej.: TV sala, iPhone de Ana</string>
+    <string name="device_nickname_clear">Quitar nombre</string>
+    <string name="device_connection_wired">Cable</string>
+    <string name="device_connection_wifi">Wi-Fi</string>
+    <string name="device_connection_wifi_band">Wi-Fi %1$s</string>
+    <string name="device_connection_wifi_signal">Wi-Fi %1$s · %2$d dBm</string>
+    <string name="device_connection_unknown">Desconocida</string>
+    <string name="device_this_phone_note">Este es el teléfono desde el que administras la red. NetPilot no permite bloquearlo.</string>
+
+    <string name="device_action_block_internet">Bloquear Internet</string>
+    <string name="device_action_unblock_internet">Restaurar Internet</string>
+    <string name="device_action_deny_wifi">Bloquear Wi-Fi</string>
+    <string name="device_action_allow_wifi">Permitir Wi-Fi</string>
+    <string name="device_action_running">Aplicando y verificando…</string>
+    <string name="device_protect_toggle">Nunca bloquear este dispositivo</string>
+
+    <string name="confirm_title_block_internet">¿Bloquear Internet a %1$s?</string>
+    <string name="confirm_title_unblock_internet">¿Restaurar Internet a %1$s?</string>
+    <string name="confirm_title_deny_wifi">¿Bloquear Wi-Fi a %1$s?</string>
+    <string name="confirm_title_allow_wifi">¿Permitir Wi-Fi a %1$s?</string>
+    <string name="confirm_body_block_internet">Seguirá conectado a la red local, pero no podrá navegar. La regla queda guardada en el router aunque cierres la app.</string>
+    <string name="confirm_body_unblock_internet">Volverá a tener acceso a Internet.</string>
+    <string name="confirm_body_deny_wifi">Se desconectará del Wi-Fi y el router no le permitirá volver a conectarse. La regla queda guardada en el router.</string>
+    <string name="confirm_body_allow_wifi">Podrá volver a conectarse al Wi-Fi.</string>
+    <string name="confirm_not_allowed_title">Acción no permitida</string>
+
+    <string name="warning_randomized_mac">Usa una MAC privada: si la cambia, el bloqueo dejará de aplicarse.</string>
+    <string name="warning_not_seen">El router no ve este dispositivo ahora mismo.</string>
+    <string name="warning_wired">Está conectado por cable: bloquear el Wi-Fi no lo afectará.</string>
+    <string name="warning_already_in_effect">El router ya está en ese estado; no cambiará nada.</string>
+
+    <string name="result_block_internet">Internet bloqueado para %1$s</string>
+    <string name="result_unblock_internet">Internet restaurado para %1$s</string>
+    <string name="result_deny_wifi">Wi-Fi bloqueado para %1$s</string>
+    <string name="result_allow_wifi">Wi-Fi permitido para %1$s</string>
+
+    <!-- Errors -->
+    <string name="error_would_lock_out_self">Es este teléfono: bloquearlo te dejaría sin acceso al router.</string>
+    <string name="error_target_is_gateway">Es el router o la puerta de enlace: bloquearlo dejaría sin red a todos.</string>
+    <string name="error_protected_device">Está en tu lista de dispositivos protegidos.</string>
+    <string name="error_self_identity_unknown">No se pudo identificar este teléfono en la red, así que no es seguro bloquear. Verifica que estés conectado al Wi-Fi del router.</string>
+    <string name="error_unsupported">Tu router no permite esta operación.</string>
+    <string name="error_not_authenticated">No hay sesión activa con el router.</string>
+    <string name="error_invalid_credentials">Usuario o contraseña incorrectos.</string>
+    <string name="error_insufficient_privileges">La cuenta no tiene permisos para esta operación.</string>
+    <string name="error_session_in_use">Otra persona tiene abierta la administración del router.</string>
+    <string name="error_locked_out">El router bloqueó temporalmente el inicio de sesión.</string>
+    <string name="error_unreachable">No se puede contactar al router.</string>
+    <string name="error_protocol_mismatch">El router respondió de forma inesperada (¿firmware distinto?).</string>
+    <string name="error_not_confirmed">El router aceptó la orden pero no aplicó el cambio.</string>
+    <string name="error_invalid_argument">Datos inválidos.</string>
+    <string name="error_unexpected">Ocurrió un error inesperado.</string>
+
+    <!-- Activity log -->
+    <string name="activity_empty_title">Sin actividad todavía</string>
+    <string name="activity_empty_body">Aquí verás cada bloqueo y desbloqueo, con su resultado verificado.</string>
+    <string name="activity_confirmed">Confirmado</string>
+    <string name="activity_failed">No aplicado</string>
+    <string name="activity_simulated_router">Router de demostración</string>
+
+    <!-- Protected devices -->
+    <string name="protected_intro">NetPilot nunca bloqueará estos dispositivos, en ningún router.</string>
+    <string name="protected_empty">No hay dispositivos protegidos. Agrega tu computadora o cualquier equipo que nunca deba quedarse sin red.</string>
+    <string name="protected_add_title">Proteger dispositivo</string>
+    <string name="protected_field_label">Nombre</string>
+    <string name="protected_field_mac">Dirección MAC</string>
+    <string name="protected_field_mac_hint">AA:BB:CC:DD:EE:FF</string>
+    <string name="protected_error_label">Escribe un nombre</string>
+    <string name="protected_error_mac">MAC inválida</string>
+    <string name="protected_remove_title">¿Quitar protección a %1$s?</string>
+    <string name="protected_remove_body">Podrá volver a ser bloqueado.</string>
+
+    <!-- Settings and recovery -->
+    <string name="settings_protected_summary">Equipos que NetPilot nunca bloqueará</string>
+    <string name="settings_recovery_summary">Qué hacer si un dispositivo quedó sin acceso</string>
+    <string name="recovery_intro">Las reglas viven en el router, no en el teléfono. Si un dispositivo importante quedó bloqueado y no puedes quitar la regla desde NetPilot:</string>
+    <string name="recovery_step_1">Desde otro dispositivo conectado a la red, abre NetPilot o el panel web del router y elimina la regla.</string>
+    <string name="recovery_step_2">Si ningún dispositivo tiene Wi-Fi, conecta una computadora por cable a un puerto LAN del router.</string>
+    <string name="recovery_step_3">En el panel web del router, busca la sección de filtrado MAC (en Huawei: Security → MAC Filter / WLAN MAC Filter) y elimina la dirección.</string>
+    <string name="recovery_step_4">Como último recurso, un reinicio de fábrica borra todas las reglas, pero también tu configuración Wi-Fi. Si el equipo es de Claro, consulta antes con ellos.</string>
+</resources>
